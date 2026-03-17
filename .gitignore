@@ -1,0 +1,8 @@
+bin/
+build/
+.DS_Store
+.vscode/
+*.log
+outputs
+outputs_original
+output_files
