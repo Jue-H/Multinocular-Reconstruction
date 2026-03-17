@@ -21,4 +21,4 @@ make -j
 cd ..
 echo "Build completed successfully."
 echo "Run the application config/eth3d_delivery_area.yaml"
-./bin/main_VO --config_file config/eth3d_delivery_area.yaml
+./bin/multi_main_VO --config_file config/eth3d_delivery_area.yaml
